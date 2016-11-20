@@ -2,7 +2,9 @@
 
 === Status
 
-This document is obsolete and preserved only for historical purposes.  See https://whispersystems.org/docs/ for the current version.
+This document is obsolete and preserved only for historical purposes.  
+
+See https://whispersystems.org/docs/ for the current version.
 
 === Goals
 * Combine the forward-secrecy of symmetric-key updating with the "future-secrecy" of an OTR-like Diffie-Hellman ratchet.
